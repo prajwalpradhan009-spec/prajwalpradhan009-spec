@@ -1,4 +1,4 @@
-name: Generate Green Contribution Snake
+name: Generate GitHub Profile Graphics
 
 on:
   schedule:
@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - uses: actions/checkout@v6
+
       - name: Generate Snake Animation
         uses: Platane/snk/svg-only@v3
         with:
@@ -20,7 +22,15 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#39d353
 
-      - name: Publish Animation
+      - name: Generate Green Contribution Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: prajwalpradhan009-spec
+          options: bg_color=0d1117&color=39d353&line=39d353&point=7ee787&area=true&area_color=238636&hide_border=true&days=31
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish Profile Graphics
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
