@@ -132,14 +132,6 @@ A futuristic AI voice assistant with **FastAPI**, **speech recognition**, **voic
 
 ---
 
-# 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prajwalpradhan009-spec&theme=algolia&no-frame=true&no-bg=true&margin-w=8" />
-</div>
-
----
-
 <div align="center">
 
 ### ✨ “Keep learning. Keep building. Keep improving.” ✨
