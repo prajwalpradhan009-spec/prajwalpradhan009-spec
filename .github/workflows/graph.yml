@@ -1,0 +1,32 @@
+name: Generate Green Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate Contribution Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: prajwalpradhan009-spec
+          options: bg_color=0d1117&color=39d353&line=39d353&point=7ee787&area=true&area_color=238636&hide_border=true&days=31
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish Graph
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: graphs
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
