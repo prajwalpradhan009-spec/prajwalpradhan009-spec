@@ -20,7 +20,7 @@
 
 <p align="center">
 
-<a href="https://prajwal-portfolio-sxgf.onrender.com">
+<a href="prajwalpradhan.is-a.dev">
 <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=39D353" />
 </a>
 
