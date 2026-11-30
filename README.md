@@ -1,10 +1,4 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:00c6ff&height=220&section=header&text=Hi%20there,%20I'm%20Prajwal%20Pradhan!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
-
-<br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=BCA+Student;Full-Stack+Web+Developer;Python+%26+AI+Enthusiast;Building+Modern+Web+Experiences" alt="Typing SVG" />
 
 </div>
